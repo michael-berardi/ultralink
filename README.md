@@ -1,6 +1,13 @@
 # UltraLink
 
-<img src="docs/icon.png" width="128" height="128" alt="UltraLink icon">
+<img src="docs/icon.png" width="96" height="96" alt="UltraLink icon">
+
+[![Latest release](https://img.shields.io/github/v/release/michael-berardi/ultralink?style=flat-square&label=release)](https://github.com/michael-berardi/ultralink/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
+[![Swift](https://img.shields.io/badge/built_with-Swift-FA7343?style=flat-square&logo=swift&logoColor=white)](#build-from-source)
+[![macOS 13+](https://img.shields.io/badge/macOS-13%2B-555?style=flat-square)](#install-and-first-use)
+
+**Your Starlink traffic, outages, and sky obstructions — live in the Mac menu bar.**
 
 A macOS menu bar app for Starlink users. See traffic, outages and obstructions without opening the router app. It reads the dish locally and never changes its settings.
 
@@ -27,6 +34,8 @@ Open UltraLink while connected to your Starlink network, then click its menu bar
 - A speed test using macOS’s `networkQuality` tool.
 
 Data totals come from the dish’s recent history. UltraLink can recover up to about 15 minutes when it starts; longer gaps are not counted. Totals are not billing measurements.
+
+If UltraLink earned a permanent spot in your Mac menu bar, starring the repo helps other Starlink users find it. Rough edges → [open an issue](https://github.com/michael-berardi/ultralink/issues).
 
 ## Updates
 
@@ -69,4 +78,6 @@ MIT. See [LICENSE](LICENSE). UltraLink is independent and is not affiliated with
 
 ---
 
-Part of [Pareto Cybernetics](https://paretocybernetics.com/projects/ultralink/): free, private, open-source tools for working with AI agents.
+**Works well with** [Good Night](https://github.com/michael-berardi/goodnight) (sunset screen warmer & dimmer) · [ultra-media-remote](https://github.com/michael-berardi/ultra-media-remote) (macOS Now Playing in Rust) · [OpenMail](https://github.com/michael-berardi/openmail) (local Mac mail app) · [All projects →](https://github.com/michael-berardi)
+
+Part of [Pareto Cybernetics](https://paretocybernetics.com/projects/ultralink/): free, private, open-source software.
