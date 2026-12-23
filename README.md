@@ -12,6 +12,8 @@ UltraLink shows your Starlink speed, outages and blocked sky in the Mac menu bar
   <img src="docs/sky-view.png" width="440" alt="The sky view, showing where the dish is blocked">
 </p>
 
+The video call freezes. Is it the dish, a tree in the way or something else? UltraLink helps you find out at a glance.
+
 It reads your dish over your own network and never changes its settings.
 
 ## Install
