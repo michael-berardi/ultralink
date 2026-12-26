@@ -1,10 +1,10 @@
 # UltraLink
 
-<img src="docs/icon.png" width="96" height="96" alt="UltraLink icon">
+When your call freezes, see what happened. Starlink speed, outages and obstructions live in your Mac menu bar.
 
-UltraLink shows your Starlink speed, outages and blocked sky in the Mac menu bar.
+**A sky view shows the patches of sky that block your dish.**
 
-[Website](https://paretocybernetics.com/projects/ultralink/) · [Download](https://github.com/michael-berardi/ultralink/releases/latest) · [Guide](docs/guide.md) · [Changelog](CHANGELOG.md)
+[Website](https://paretocybernetics.com/projects/ultralink/) · [Guide](docs/guide.md) · [Releases](https://github.com/michael-berardi/ultralink/releases) · [Changelog](CHANGELOG.md)
 
 <p align="center">
   <img src="docs/popover.png" width="320" alt="The UltraLink window with speed charts and outages">
@@ -12,36 +12,41 @@ UltraLink shows your Starlink speed, outages and blocked sky in the Mac menu bar
   <img src="docs/sky-view.png" width="440" alt="The sky view, showing where the dish is blocked">
 </p>
 
-The video call freezes. Is it the dish, a tree in the way or something else? UltraLink helps you find out at a glance.
+## Why UltraLink
 
-It reads your dish over your own network and never changes its settings.
+- **Always in view.** Download and upload speed, or latency, sit in the menu bar.
+- **Evidence, not guesses.** Outages, dropped data, obstruction and power are charted from 15 minutes to a week.
+- **Read-only.** It asks your dish for readings over your own network and never changes its settings.
+- **Local history.** About a week of detail, a year of daily totals and the last 200 outages stay on your Mac.
+- **Try it without a dish.** Demo mode shows sample data and writes no history.
 
 ## Install
 
-On a Mac with macOS 13 or newer, [download the latest published UltraLink release](https://github.com/michael-berardi/ultralink/releases/latest), open it and drag UltraLink to Applications. The app is signed and checked by Apple.
+You need macOS 13 or newer. [Download the latest release](https://github.com/michael-berardi/ultralink/releases/latest), open it and drag UltraLink to Applications. The app is signed and notarized by Apple.
 
 ## First use
 
-Connect to your Starlink network, open UltraLink and click its icon in the menu bar. If your dish has a different address, enter it in **Settings › Dish** and press Return. With your own router, make sure your network can still reach the dish. To look around without a dish, turn on **Settings › Data › Demo mode**.
+Connect to your Starlink network, open UltraLink and click its menu bar icon. Speed and charts appear once it reaches the dish. If your dish uses another address, enter it in **Settings › Dish** and press Return. With your own router, make sure your network can reach the dish. No dish? Turn on **Settings › Data › Demo mode**.
 
-## What it shows
+## What you can do
 
-- Download and upload speed, or delay, right in the menu bar.
-- Outages, dropped data, blocked sky, power use and how long the dish has been on.
-- Charts for the last 15 minutes, hour, day and week.
-- How much data you used today and this month.
-- A map of the sky with the parts that are blocked.
-- Notifications when the connection drops and comes back, if you allow them.
-- A speed test, using the one built into macOS.
+- Check today's and this month's estimated data use.
+- Inspect the obstruction map, pointing direction, tilt, GPS and firmware.
+- Get a notification when the connection drops and returns, if you allow it.
+- Run a speed test with the tool built into macOS.
 
-Data use is an estimate. UltraLink can fill in about 15 minutes from before it was opened, so do not use it to check your bill.
+The [guide](docs/guide.md) lists every reading.
+
+## Compatibility and limitations
+
+UltraLink is a Mac app and needs network access to your dish. Data use is an estimate: it can recover about 15 minutes from before launch, so do not use it to check your bill.
 
 ## Privacy
 
 - No telemetry and no account. Readings from your dish stay on this Mac.
-- The only automatic internet request is one anonymous update check a day. Turn it off in **Settings › Updates**, or let updates install by themselves there.
+- The only automatic internet request is one anonymous update check a day, which you can turn off in Settings.
 - The speed test contacts Apple, only when you start it.
-- UltraLink keeps a week of detailed readings, about a year of daily totals and the last 200 outages. **Settings › Data › Erase History…** removes them.
+- **Settings › Data › Erase History…** removes stored readings.
 - [PRIVACY.md](PRIVACY.md) has the details.
 
 ## More
